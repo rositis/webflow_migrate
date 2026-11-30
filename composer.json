@@ -1,0 +1,25 @@
+{
+    "name": "drupal/webflow_migrate",
+    "description": "Migrates content, media, and URLs from a Webflow site into Drupal using the Migrate API.",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "keywords": [
+        "Drupal",
+        "Webflow",
+        "migrate",
+        "migration"
+    ],
+    "homepage": "https://github.com/rositis/webflow_migrate",
+    "support": {
+        "issues": "https://github.com/rositis/webflow_migrate/issues",
+        "source": "https://github.com/rositis/webflow_migrate"
+    },
+    "require": {
+        "php": ">=8.3",
+        "drupal/core": "^11.2 || ^12",
+        "drupal/migrate_plus": "^6.0"
+    },
+    "suggest": {
+        "drupal/migrate_tools": "Provides Drush commands and a UI for running and rolling back the generated migrations."
+    }
+}

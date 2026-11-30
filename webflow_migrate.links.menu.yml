@@ -1,0 +1,5 @@
+webflow_migrate.settings:
+  title: 'Webflow Migrate'
+  description: 'Connect to Webflow and configure migration settings.'
+  parent: system.admin_config_services
+  route_name: webflow_migrate.settings

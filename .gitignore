@@ -1,0 +1,10 @@
+# Dependencies installed when testing the module on its own.
+/vendor/
+/composer.lock
+/node_modules/
+
+# Local tooling and OS files.
+.idea/
+.DS_Store
+.phpunit.result.cache
+.phpunit.cache/

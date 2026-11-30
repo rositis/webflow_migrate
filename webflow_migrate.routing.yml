@@ -1,0 +1,7 @@
+webflow_migrate.settings:
+  path: '/admin/config/services/webflow-migrate'
+  defaults:
+    _form: '\Drupal\webflow_migrate\Form\SettingsForm'
+    _title: 'Webflow Migrate'
+  requirements:
+    _permission: 'administer webflow migrate'

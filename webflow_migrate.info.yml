@@ -1,0 +1,9 @@
+name: 'Webflow Migrate'
+type: module
+description: 'Migrates content, media, and URLs from a Webflow site into Drupal using the Migrate API.'
+package: Migration
+core_version_requirement: ^11.2 || ^12
+configure: webflow_migrate.settings
+dependencies:
+  - drupal:migrate
+  - migrate_plus:migrate_plus

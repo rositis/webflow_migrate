@@ -1,0 +1,3 @@
+site_id: ''
+api_base_uri: 'https://api.webflow.com/v2'
+snapshot_directory: 'private://webflow_migrate'

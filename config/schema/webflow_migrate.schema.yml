@@ -1,0 +1,23 @@
+webflow_migrate.settings:
+  type: config_object
+  label: 'Webflow Migrate settings'
+  constraints:
+    FullyValidatable: ~
+  mapping:
+    site_id:
+      type: string
+      label: 'Webflow site ID'
+      constraints:
+        Regex:
+          pattern: '/^[a-f0-9]{24}$|^$/'
+          message: 'The Webflow site ID must be a 24-character hexadecimal string.'
+    api_base_uri:
+      type: uri
+      label: 'Webflow API base URI'
+      constraints:
+        NotBlank: []
+    snapshot_directory:
+      type: string
+      label: 'Directory for JSON snapshots and downloaded assets'
+      constraints:
+        NotBlank: []

@@ -1,0 +1,4 @@
+administer webflow migrate:
+  title: 'Administer Webflow Migrate'
+  description: 'Configure the Webflow connection and run Webflow migrations.'
+  restrict access: true
