@@ -88,7 +88,9 @@ this module:
 
 ```
 vendor/bin/phpcs -p web/modules/custom/webflow_migrate
-vendor/bin/phpstan analyse -c web/modules/custom/webflow_migrate/phpstan.neon.dist web/modules/custom/webflow_migrate
+vendor/bin/phpstan analyse \
+  -c web/modules/custom/webflow_migrate/phpstan.neon.dist \
+  web/modules/custom/webflow_migrate
 vendor/bin/phpunit -c web/core web/modules/custom/webflow_migrate
 ```
 

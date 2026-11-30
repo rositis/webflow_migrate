@@ -42,7 +42,9 @@ final class SettingsForm extends ConfigFormBase {
       '#title' => $this->t('API token'),
       '#markup' => $has_token
         ? $this->t('An API token is configured in settings.php.')
-        : $this->t('No API token found. Add <code>$settings[\'@key\'] = \'YOUR_TOKEN\';</code> to settings.php (or settings.local.php).', ['@key' => self::TOKEN_SETTING]),
+        : $this->t('No API token found. Add <code>@code</code> to settings.php (or settings.local.php).', [
+          '@code' => sprintf("\$settings['%s'] = 'YOUR_TOKEN';", self::TOKEN_SETTING),
+        ]),
     ];
 
     $form['site_id'] = [
